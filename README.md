@@ -1,4 +1,4 @@
-# 🚀 AI-Powered Trello ⇆ Zoho Cliq Omni-Integrator
+#  AI-Powered Trello ⇆ Zoho Cliq Omni-Integrator
 
 > **Full-stack integration system with real-time sync, AI-powered insights, and comprehensive dashboard**
 
@@ -6,7 +6,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -20,7 +20,7 @@
 - [Development](#development)
 - [Troubleshooting](#troubleshooting)
 
-## 🎯 Overview
+##  Overview
 
 This is a **fully functional MVP** multi-module system that integrates Trello with Zoho Cliq, featuring:
 
@@ -30,7 +30,7 @@ This is a **fully functional MVP** multi-module system that integrates Trello wi
 - **Real-time Sync Engine**: Bidirectional data synchronization
 - **AI-Powered Insights**: Task summarization, priority analysis, and productivity metrics
 
-### ⚠️ Production Deployment Considerations
+###  Production Deployment Considerations
 
 This system is a **working MVP foundation**. Before deploying to production, consider implementing:
 
@@ -45,21 +45,21 @@ This system is a **working MVP foundation**. Before deploying to production, con
 
 The current implementation provides a solid foundation with all core features working and can be used for development, testing, and demonstration purposes.
 
-## ✨ Features
+##  Features
 
-### 🔄 Real-Time Synchronization
+###  Real-Time Synchronization
 - Automatic sync between Trello boards and Zoho Cliq
 - Webhook-based updates
 - Scheduled background sync every 5 minutes
 - Comprehensive sync logging
 
-### 🤖 AI-Powered Insights
+###  AI-Powered Insights
 - **Task Summarization**: AI-generated summaries for cards
 - **Priority Analysis**: Automatic priority classification (High/Medium/Low)
 - **Task Extraction**: Extract actionable tasks from text
 - **Productivity Analytics**: Completion rates, urgent tasks, and trends
 
-### 💬 Zoho Cliq Integration
+###  Zoho Cliq Integration
 - **Slash Commands**:
   - `/trello connect` - Connect Trello account
   - `/trello boards` - List all boards
@@ -72,14 +72,14 @@ The current implementation provides a solid foundation with all core features wo
   - Priority heatmaps
   - Productivity scores
 
-### 🔐 Authentication & Security
+###  Authentication & Security
 - OAuth 2.0 for Trello
 - OAuth 2.0 for Zoho Cliq
 - JWT-based session management
 - Webhook signature verification
 - Secure secret management
 
-## 🏗️ Architecture
+##  Architecture
 
 \`\`\`mermaid
 graph TB
@@ -117,7 +117,7 @@ graph TB
     I -.Commands.-> C
 \`\`\`
 
-## 📁 Project Structure
+##  Project Structure
 
 \`\`\`
 .
@@ -170,7 +170,7 @@ graph TB
 └── README.md
 \`\`\`
 
-## 🚀 Installation
+##  Installation
 
 ### Prerequisites
 
@@ -224,7 +224,7 @@ The services will be available at:
 - Backend API: http://localhost:3000
 - AI Service: http://localhost:8000
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Required Environment Variables
 
@@ -287,7 +287,7 @@ SESSION_SECRET=your_session_secret_here
 
 **Note**: The AI service works without OpenAI (using rule-based fallbacks), but AI features are limited.
 
-## 📚 API Documentation
+##  API Documentation
 
 ### Authentication Endpoints
 
@@ -443,7 +443,7 @@ Content-Type: application/json
 }
 \`\`\`
 
-## 🎮 Zoho Cliq Extension
+##  Zoho Cliq Extension
 
 ### Installation
 
@@ -493,7 +493,7 @@ The dashboard widget provides:
   - Task Analytics
 - **Quick Actions**: Click cards to open in Trello
 
-## 💻 Development
+##  Development
 
 ### Running in Development Mode
 
@@ -532,7 +532,7 @@ Update webhook URLs in:
 - Trello webhook configuration
 - Zoho Cliq extension manifest
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Backend Issues
 
@@ -588,7 +588,7 @@ POST /api/sync/start
 - Verify API endpoints are accessible
 - Check CORS configuration
 
-## 📝 Database Schema
+##  Database Schema
 
 ### Core Models
 
@@ -601,7 +601,7 @@ POST /api/sync/start
 - **AIInsights**: AI-generated insights for cards
 - **SyncLog**: Synchronization activity logs
 
-## 🔐 Security Best Practices
+##  Security Best Practices
 
 1. **Never commit secrets**: Use environment variables
 2. **Rotate tokens regularly**: Implement token refresh
@@ -610,7 +610,7 @@ POST /api/sync/start
 5. **Implement rate limiting**: Protect against abuse
 6. **Audit logs**: Monitor sync and API activity
 
-## 🚢 Deployment
+##  Deployment
 
 ### Production Checklist
 
@@ -625,11 +625,11 @@ POST /api/sync/start
 - [ ] Update CORS settings
 - [ ] Configure proper error handling
 
-## 📄 License
+##  License
 
 MIT License - see LICENSE file for details
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -639,7 +639,7 @@ Contributions are welcome! Please follow these steps:
 4. Test thoroughly
 5. Submit a pull request
 
-## 📧 Support
+##  Support
 
 For issues and questions:
 - Open an issue on GitHub
